@@ -14,7 +14,7 @@ obsidian_source: "6. Posts/tistory/블로그 기술문서 - etc/OWASP Korea Day 
 ![tistory-999991-2](/assets/img/posts/owasp-korea-day-2026-컨퍼런스-참여-후기/tistory-999991-2.jpg)
 *팜플랫*
 
-26. 11. 30. (토)에 스페이스쉐어 삼성역센터에서 열린 OWASP Korea Day 2026 컨퍼런스를 다녀왔습니다!
+26\. 11\. 30\. (토)에 스페이스쉐어 삼성역센터에서 열린 OWASP Korea Day 2026 컨퍼런스를 다녀왔습니다!
 
 입장하니 팔찌와 위에 보이는 팜플랫을 받았습니다. 팜플랫에는 발표순서와 스티커를 모으는 부분이 있었습니다.
 
