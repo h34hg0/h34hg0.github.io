@@ -221,5 +221,3 @@ print(x) # flag
 값이 너무 작아서 안보여드릴거에요 ㅋㅋ
 
 ![tistory-1797244212923-6](/assets/img/posts/mathematics-modular-math/tistory-1797244212923-6.png)
-
-야
