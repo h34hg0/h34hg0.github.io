@@ -1,6 +1,6 @@
 ---
 title: "General - Data Formats"
-date: 2026-11-18 23:38:49 +0900
+date: 2026-12-15 15:11:59 +0900
 categories: ["CTF/Wargame", "CryptoHack"]
 tags: ["cryptohack", "Data Formats", "GENERAL"]
 tistory_url: https://heahgo.tistory.com/entry/General-Data-Formats
@@ -280,3 +280,5 @@ Advanced에 들어가 해시한 값에 맞는 타입을 고르고 해시를 입�
 ![tistory-999994-4](/assets/img/posts/general-data-formats/tistory-999994-4.png)
 
 crt.sh ID 맨 윗부분을 누르면 Subject: commonName 부분에 서브도메인이 있어 그 도메인으로 접속하면 flag가 나온다.
+
+![tistory-999994-5](/assets/img/posts/general-data-formats/tistory-999994-5.png)

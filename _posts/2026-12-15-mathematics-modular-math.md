@@ -1,6 +1,6 @@
 ---
 title: "Mathematics - Modular Math"
-date: 2026-12-14 19:29:13 +0900
+date: 2026-12-15 15:12:06 +0900
 categories: ["CTF/Wargame", "CryptoHack"]
 tags: ["cryptohack", "Mathematics", "Modular Math"]
 tistory_url: https://heahgo.tistory.com/entry/Mathematics-Modular-Math-1
